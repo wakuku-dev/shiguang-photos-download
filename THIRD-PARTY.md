@@ -16,6 +16,7 @@
 
 - Natural Earth, public domain: https://www.naturalearthdata.com
 - © OpenStreetMap contributors, ODbL: https://www.openstreetmap.org/copyright
+- 地名搜索 / Place search: Nominatim, © OpenStreetMap contributors, ODbL: https://operations.osmfoundation.org/policies/nominatim/
 - OpenFreeMap © OpenMapTiles: https://openfreemap.org
 
 FFmpeg、libvips、libheif 以独立文件随软件提供，可以自行替换。

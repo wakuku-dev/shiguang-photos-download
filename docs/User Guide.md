@@ -52,6 +52,7 @@ Photos in **Recently Deleted** are still in their original folders. A file moves
 - Choose **Map** to see photos where they were taken. Zoom in for more detail, and click a photo to open it.
 - Choose **Places** to browse by city.
 - **Map Settings** lets you change the map or use an offline one. With an online map, the map provider can see the area you view, but photos are never uploaded.
+- When you search for a place, the text you type is sent to OpenStreetMap. With the offline map, nothing is sent and you can search for cities only.
 
 ## 5. Import from iPhone
 
@@ -75,11 +76,11 @@ You can also try an Android phone: after connecting, choose **File transfer** in
 
 ## 6. Fill in missing dates and places
 
-Photos saved from WeChat and WhatsApp have usually lost their date and place. They are listed under **Missing Info**, and each one is marked with what it lacks.
+Photos saved from WeChat and WhatsApp have usually lost their date and place. They are listed under **Missing Info**, and each one is marked with what it lacks. PNG screenshots never have a location, so they are not counted and have their own **Screenshots** filter.
 
 - **Match Originals:** if the library has the original of the same photo, the date and place can be taken from it.
 - **Suggest Places:** suggests a place from photos you took within 3 hours. Nothing is saved until you confirm.
-- **Location:** select photos, choose **Location**, click the map, then save.
+- **Location:** select photos, choose **Location**, type the name of a hotel, sight or city, choose **Search**, pick a result, then save. You can also click the map or paste coordinates. If nothing is found, add the city or try the local name.
 - **Adjust Date:** select photos and choose **Adjust Date**.
 - **Date Is Correct:** if the date shown is right, choose this and the photo no longer counts as missing a date.
 
