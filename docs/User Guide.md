@@ -43,6 +43,7 @@ Photos stay in their original folders. The app never moves, changes or uploads t
 | Delete | Select and press Delete. Photos go to **Recently Deleted** first and can be restored |
 | See only screenshots | Choose **Screenshots**. If one is sorted wrongly, right-click it and choose **Not a Screenshot** or **Mark as Screenshot** |
 | Clean up duplicates | Open **Duplicates**, choose which file to keep, tick groups or **Select all**, then choose **Delete Selected Copies** |
+| Clean up iPhone 16:9 pairs | Shooting in 16:9 leaves two files: the name with `IMG_E` is the 16:9 version, the other is the 4:3 original. Open **Duplicates**, choose **iPhone 16:9 and Original**, pick which kind to keep, then **Select all** and delete. Without the 4:3 original, the cropped-away parts are gone |
 
 Photos in **Recently Deleted** are still in their original folders. A file moves to the Windows Recycle Bin only after you delete the original there and confirm.
 
