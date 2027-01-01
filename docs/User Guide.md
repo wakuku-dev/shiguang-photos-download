@@ -41,7 +41,8 @@ Photos stay in their original folders. The app never moves, changes or uploads t
 | Select several | Click the circle on a thumbnail, then Shift-click another to select the range. Ctrl+A selects all |
 | Make an album | Select photos, then choose **Add to Album** |
 | Delete | Select and press Delete. Photos go to **Recently Deleted** first and can be restored |
-| Clean up duplicates | Open **Duplicates**, check the list, then remove the copies |
+| See only screenshots | Choose **Screenshots**. If one is sorted wrongly, right-click it and choose **Not a Screenshot** or **Mark as Screenshot** |
+| Clean up duplicates | Open **Duplicates**, choose which file to keep, tick groups or **Select all**, then choose **Delete Selected Copies** |
 
 Photos in **Recently Deleted** are still in their original folders. A file moves to the Windows Recycle Bin only after you delete the original there and confirm.
 
@@ -76,7 +77,7 @@ You can also try an Android phone: after connecting, choose **File transfer** in
 
 ## 6. Fill in missing dates and places
 
-Photos saved from WeChat and WhatsApp have usually lost their date and place. They are listed under **Missing Info**, and each one is marked with what it lacks. PNG screenshots never have a location, so they are not counted and have their own **Screenshots** filter.
+Photos saved from WeChat and WhatsApp have usually lost their date and place. They are listed under **Missing Info**, and each one is marked with what it lacks. Screenshots never have a location, so they are not counted and have their own **Screenshots** filter.
 
 - **Match Originals:** if the library has the original of the same photo, the date and place can be taken from it.
 - **Suggest Places:** suggests a place from photos you took within 3 hours. Nothing is saved until you confirm.
